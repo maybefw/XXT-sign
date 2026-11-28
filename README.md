@@ -1,9 +1,11 @@
+
 # XXT-sign 2026.11.28更新可用
 🫥🫥🫥超星学习通签到已可用 支持普通签到、拍照签到、手势签到、位置签到、二维码签到 支持查看签到码查看手势，签到码手势位置普通全部都是一键签到。二维码签到需要发给同学。人脸签到已过。签退也全部实现  
 学习通在线签到 超星 泛雅
 在线网址:https://xxt.xiaoe.app
 
 联系：<img width="400" height="550" alt="fed5fc3ff2cd35c59bc0b99ed8942b22" src="https://github.com/user-attachments/assets/a793f3de-c484-4f2a-8634-cde61468132e" />
+<img width="400" height="620" alt="8bb79255ebd648cf5c3ad10645dff4fa" src="https://github.com/user-attachments/assets/0f2be747-6ad3-4a1a-93fe-831d8ce07874" />
 
 
 

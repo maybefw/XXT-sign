@@ -1,8 +1,11 @@
-# XXT-sign
-🫥🫥🫥学习通签到已可用，目前支持除了二维码签到之外的所有签到 均是一键签到，签到码，手势，位置（指定位置或不指定位置都可） 普通签到都是一键签到   
-<img src="https://github.com/user-attachments/assets/2f24f805-2ac5-4c96-9d1a-cfd4117aaf9e" width="400" />
+# XXT-sign 2026.11.28更新可用
+🫥🫥🫥学习通签到已可用 支持查看签到码查看手势，签到码手势位置普通全部都是一键签到。二维码签到需要发给同学。人脸签到已过
+在线网址:https://xxt.xiaoe.app
+联系：<img width="400" height="550" alt="fed5fc3ff2cd35c59bc0b99ed8942b22" src="https://github.com/user-attachments/assets/a793f3de-c484-4f2a-8634-cde61468132e" />
 
-联系v：_jianlou     
+
+
+   
 开源一个早期版本 供大家参考交流🫠
 ## FLOWCHART
 ![7c5c40721d3b23b853ee1116b389d78](https://github.com/user-attachments/assets/eaa8ee2d-b519-4af0-9ba7-1cf6c20d86e6)

@@ -4,8 +4,8 @@
 学习通在线签到 超星 泛雅
 在线网址:https://xxt.xiaoe.app
 
-联系：<img width="400" height="550" alt="fed5fc3ff2cd35c59bc0b99ed8942b22" src="https://github.com/user-attachments/assets/a793f3de-c484-4f2a-8634-cde61468132e" />
-<img width="400" height="570" alt="8bb79255ebd648cf5c3ad10645dff4fa" src="https://github.com/user-attachments/assets/0f2be747-6ad3-4a1a-93fe-831d8ce07874" />
+联系：
+<img width="400" height="570" alt="3adfe56860dce7ab587187387a174148" src="https://github.com/user-attachments/assets/953b8ac8-221a-4784-a1ca-1ac1cf25755f" />
 
 
 
